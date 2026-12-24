@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R] >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Length 1790 >> stream
+BT
+/F1 15 Tf 1 0 0 1 50 760 Tm (IPTV Holland - 4K IPTV Installatie- & Netwerkgids 2026) Tj
+/F1 10 Tf 1 0 0 1 50 738 Tm (Officiele documentatie | Bijgewerkt: 2026-12-24 | Bron: https://iptv-holland.shop/) Tj
+/F1 12 Tf 1 0 0 1 50 706 Tm (Wat je in deze gids vindt:) Tj
+/F1 10 Tf 1 0 0 1 50 686 Tm (Installatie in vier stappen) Tj
+/F1 9 Tf 1 0 0 1 50 668 Tm (De volgorde maakt uit. Zet eerst de speler op hardwarematige decodering, voeg dan de playlist t) Tj
+/F1 9 Tf 1 0 0 1 50 654 Tm (oe en geef de app een paar minuten om zenders en EPG op te halen. Forceer daarna één volledige ) Tj
+/F1 10 Tf 1 0 0 1 50 634 Tm (Prijzen en pakketten) Tj
+/F1 9 Tf 1 0 0 1 50 616 Tm (De opzet is simpel: een 24u live test voor EUR2,99 om alles te controleren, een 1 jaar VIP-pakket) Tj
+/F1 9 Tf 1 0 0 1 50 602 Tm ( van EUR79 en een lifetime VIP van EUR84 waarbij de premium app gratis zit. Geen verborgen kosten a) Tj
+/F1 10 Tf 1 0 0 1 50 582 Tm (EPG, catch-up en zappen) Tj
+/F1 9 Tf 1 0 0 1 50 564 Tm (De EPG vult zich binnen enkele minuten na de eerste start. Staat de gids leeg of loop je een uu) Tj
+/F1 9 Tf 1 0 0 1 50 550 Tm (r achter? Stel de juiste tijdzone in, ververs de gids handmatig en controleer of de XMLTV-bron ) Tj
+/F1 10 Tf 1 0 0 1 50 530 Tm (Bufferproblemen oplossen) Tj
+/F1 9 Tf 1 0 0 1 50 512 Tm (Bufferklachten komen zelden door de zender zelf. Test eerst met een kabel in plaats van wifi, z) Tj
+/F1 9 Tf 1 0 0 1 50 498 Tm (et DNS op 1.1.1.1 en schakel IPv6 uit. Werkt mobiele data wel en je thuisverbinding niet, dan z) Tj
+/F1 10 Tf 1 0 0 1 50 468 Tm (- Officiële website: https://iptv-holland.shop/) Tj
+/F1 10 Tf 1 0 0 1 50 444 Tm (- Prijzen & pakketten: https://iptv-holland.shop/prijzen/) Tj
+/F1 9 Tf 1 0 0 1 50 70 Tm (Support via WhatsApp - IPTV Holland \(iptv-holland.shop\)) Tj
+ET
+endstream endobj
+6 0 obj << /Type /Annot /Subtype /Link /Rect [54 465 555 480] /Border [0 0 0] /A << /S /URI /URI (https://iptv-holland.shop/) >> >> endobj
+7 0 obj << /Type /Annot /Subtype /Link /Rect [54 441 555 456] /Border [0 0 0] /A << /S /URI /URI (https://iptv-holland.shop/prijzen/) >> >> endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000263 00000 n 
+0000000333 00000 n 
+0000002175 00000 n 
+0000002314 00000 n 
+trailer << /Size 8 /Root 1 0 R >>
+startxref
+2461
+%%EOF
